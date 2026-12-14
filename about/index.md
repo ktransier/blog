@@ -1,26 +1,10 @@
 ---
-layout: post
-published: true
+layout: page
+title: About
 ---
 
-<div class="post-title">About</div>
+I'm Kenneth Transier, a software engineer in Seattle. For ten years I've built iOS apps: Blue Bottle Coffee's order-ahead app from its first commit, Tavour's mobile apps, and the purchase funnel of the GOAT app.
 
-Hi! I’m Kenneth Transier. I am a software engineer based in Seattle, WA. This is my personal blog where I post project updates, technical write-ups, and photography adventures. Thanks for stopping by.
+The rest of the time I build [my own projects](/#projects). I've run the Crisis Tracker for Invisible Children since 2013. Lately it's been maps: bike paths across Washington, and Trail Commons, a map and editor for mountain bike trails on OpenStreetMap.
 
-
-Projects:
-
-* [Fielded](https://fielded.shop) - a search engine for products that ship direct to consumer
-
-* [Crisis Tracker](https://crisistracker.org/map) - a real-time crisis mapping application for Invisible Children that broadcasts Lord's Resistance Army attacks from early-warning radios across central Africa
-
-* [Paddleboard](https://paddleboard.news) - a Seattle news aggregator that pulls from local newspapers and neighborhood blogs, alongside weather, sports scores and election info
-
-* [Washington Bike Map](https://wabikemap.com) - a map of bike paths in Washington state pulled from various state, county and city sources
-
-* [Training Plan](https://trainingplan.app) - an app that helps endurance athletes set and achieve their training goals
-
-* [Sidereus Nuncius](https://sidereusnuncius.org) - After visiting the Galileo Museum, I was inspired to read Galileo's Starry Messenger and realized there wasn't a public-domain version of his work that uses his original drawings. This takes a version translated in 1880, adds the original drawings and makes it easy to read on mobile
-
-You can reach me at
-<a href="mailto:hello@kenneth.fm">hello@kenneth.fm</a>.
+Write to me at <a href="mailto:hello@kenneth.fm">hello@kenneth.fm</a>.

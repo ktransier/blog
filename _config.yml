@@ -1,5 +1,28 @@
-name: "Kenneth.fm"
-description: "Kenneth's blog"
-url: "http://localhost:4000"
+title: "Kenneth Transier"
+name: "Kenneth Transier"
+description: "Kenneth Transier is a senior iOS engineer in Seattle. Projects, writing and CV."
+url: "https://kenneth.fm"
+email: "hello@kenneth.fm"
+github: "ktransier"
+linkedin: "kennethtransier"
 permalink: /:categories/:title/
 excerpt_separator: <!--more-->
+
+collections:
+  projects:
+    output: false
+
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - README.md
+  - static.json
+  - sd-slugs.txt
+  - resume/README.md
+  - resume/resume.typ
+  - config

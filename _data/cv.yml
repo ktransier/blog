@@ -1,0 +1,67 @@
+headline: Senior iOS Engineer
+location: Seattle, WA
+summary: >-
+  I build iOS apps. I took Blue Bottle Coffee's order-ahead app from a blank
+  project to 70 cafes in six months, and rebuilt the core purchase funnel of
+  the GOAT app.
+
+experience:
+  - company: GOAT
+    dates: Jan 2022 – Aug 2026
+    roles:
+      - title: Senior Software Engineer II
+        bullets:
+          - Built and released critical, highly crafted experiences in the GOAT iOS app, leading extensive refactors of the core purchase funnel, including a fully redesigned search experience, PDP and Buy Bar.
+          - Served as iOS lead, coordinating across iOS, product, design, backend and QA. Wrote software design documents defining objectives, architecture and sequencing, and partnered with PMs to set and hit every project deadline.
+          - "Helped move the mobile team to AI-assisted development: introduced our first AGENTS.md, worked with infra to enable @Claude in our GitHub org, and automated maintenance and library upgrades with agents running in GitHub Actions."
+      - title: Senior Software Engineer I
+        bullets:
+          - Led the codebase's move to Swift Concurrency and SwiftUI, setting the patterns for both and running demos and presentations to drive team adoption.
+
+  - company: Tavour
+    dates: May 2020 – Sept 2021
+    roles:
+      - title: Senior Software Engineer
+        bullets:
+          - Led Tavour's React Native mobile apps, reshaping the app with community and search features to reach new audiences.
+          - Owned integration of a major machine learning initiative that let users look up products by photo 10x faster, building the bridge between the React Native frontend and on-device Swift Core ML models.
+
+  - company: Blue Bottle Coffee
+    dates: Jul 2016 – May 2020
+    roles:
+      - title: Senior Software Engineer
+        bullets:
+          - Led development of Blue Bottle's flagship iOS order-ahead app from the ground up, from concept to nationwide launch across 70 cafes in 6 months.
+          - The app generated $2.5M in revenue and 300k orders in its first year, at a 35% daily conversion rate.
+          - Retooled the engineering team to be mobile-focused, leading talks on iOS and Swift development and providing technical leadership.
+          - Built the app's checkout and payment flows, integrating the Square SDK for vaulting cards, processing transactions and supporting Apple Pay.
+      - title: Software Engineer
+        bullets:
+          - Built Coffee Match, Blue Bottle's coffee recommendation engine. Worked with the coffee team to classify coffees and built a scoring engine that matches customers with coffees that fit their taste.
+          - Focused on payment infrastructure for the Rails e-commerce platform, adding Apple Pay and PayPal to checkout; PayPal led to a 20% increase in conversion.
+
+  - company: Move Loot
+    dates: Jul 2015 – May 2016
+    roles:
+      - title: Software Engineer
+        bullets:
+          - Built customer-facing features for a national two-sided furniture marketplace and improved warehouse logistics flows in a Rails codebase.
+
+skills:
+  - label: iOS
+    items: Swift, SwiftUI, UIKit, Swift Concurrency, Xcode, Swift Testing, XCTest
+  - label: Architecture
+    items: MVVM, dependency injection, protocol-oriented design
+  - label: Platform
+    items: Apple Pay, APNs, SPM
+  - label: Delivery
+    items: Xcode Cloud, GitHub Actions, feature flags, A/B testing, App Store releases
+  - label: AI tooling
+    items: Claude Code, agentic workflows, LLM APIs
+  - label: Web & backend
+    items: Ruby, Ruby on Rails, TypeScript, React, PostgreSQL, Cloudflare, Mapbox
+
+education:
+  - school: University of Washington
+    detail: B.A., Political Science, focus in International Security
+    year: "2015"
