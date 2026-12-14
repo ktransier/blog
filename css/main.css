@@ -59,9 +59,9 @@ section { margin-bottom: 4rem; }
 .projects .name { font-weight: 600; text-decoration: none; }
 .projects li:hover .name { text-decoration: underline; }
 .projects .sub { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
-.store { white-space: nowrap; margin-left: 0.35rem; color: var(--muted); text-decoration: none; }
-.store:hover { color: var(--text); text-decoration: underline; }
-.icon { width: 1em; height: 1em; vertical-align: -0.12em; margin-right: 0.2em; }
+.store { white-space: nowrap; margin-left: 0.4rem; color: var(--muted); text-decoration: none; }
+.store:hover { color: var(--text); }
+.icon { width: 1.15em; height: 1.15em; vertical-align: -0.2em; }
 
 .meta { color: var(--muted); margin: -1rem 0 2rem; }
 
