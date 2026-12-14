@@ -10,3 +10,12 @@
   </li>
   {% endfor %}
 </ul>
+<script>
+  document.querySelectorAll(".projects li").forEach(function (li) {
+    li.addEventListener("click", function (e) {
+      if (e.target.closest("a") || String(window.getSelection())) return;
+      var a = li.querySelector("a.name");
+      if (e.metaKey || e.ctrlKey) window.open(a.href, "_blank"); else location.href = a.href;
+    });
+  });
+</script>

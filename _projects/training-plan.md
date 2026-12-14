@@ -1,6 +1,6 @@
 ---
 title: Training Plan
-tagline: A training log for endurance athletes.
+tagline: "Minimalist training log for endurance athletes"
 link: https://trainingplan.app
 order: 7
 ios: https://apps.apple.com/us/app/trainingplan-app/id1493068768

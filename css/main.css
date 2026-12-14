@@ -55,8 +55,6 @@ section { margin-bottom: 4rem; }
 .projects li { position: relative; display: flex; align-items: center; gap: 1rem; padding: 0.6rem 0.75rem; margin: 0 -0.75rem; border-radius: 10px; cursor: pointer; }
 .projects li:hover { background: var(--hover); }
 /* the name's link covers the whole row; store links sit above it */
-.projects .name::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
-.projects .store { position: relative; z-index: 1; }
 .projects .logo { width: 52px; height: 52px; flex: none; display: block; border-radius: 22%; }
 .projects .name { font-weight: 600; text-decoration: none; }
 .projects li:hover .name { text-decoration: underline; }

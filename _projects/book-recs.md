@@ -1,6 +1,6 @@
 ---
 title: Book Recs
-tagline: Everything about a book, and where to buy, borrow or listen.
+tagline: "The best way to recommend a book"
 link: https://bookrecs.club
 order: 2
 logo: /images/logos/book-recs.svg

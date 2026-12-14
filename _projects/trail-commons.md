@@ -1,6 +1,6 @@
 ---
 title: Trail Commons
-tagline: Mountain bike trail maps, built on OpenStreetMap.
+tagline: "Open map of mountain bike trails"
 link: https://trailcommons.app
 order: 1
 android: https://play.google.com/store/apps/details?id=app.trailcommons.android

@@ -1,6 +1,6 @@
 ---
 title: Crisis Tracker
-tagline: Real-time map of armed-group attacks in central Africa.
+tagline: Real-time map of armed-group attacks in central Africa
 link: https://crisistracker.org
 order: 8
 logo: /images/logos/crisis-tracker.png

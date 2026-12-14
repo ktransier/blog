@@ -1,6 +1,6 @@
 ---
 title: Washington Bike Map
-tagline: Every bike path in Washington state on one map.
+tagline: Every bike path in Washington state on one map
 link: https://wabikemap.com
 order: 4
 logo: /images/logos/washington-bike-map.svg

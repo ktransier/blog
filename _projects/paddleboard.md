@@ -1,6 +1,6 @@
 ---
 title: Paddleboard
-tagline: Seattle news from local papers and neighborhood blogs.
+tagline: "Seattle news, sports and weather aggregator"
 link: https://paddleboard.news
 order: 5
 logo: /images/logos/paddleboard.svg
