@@ -1,34 +1,13 @@
 ---
-layout: main
-title: CV
+layout: null
+permalink: /cv/
 ---
-{% assign cv = site.data.cv %}
-<h1>CV</h1>
-<p>{{ cv.summary }} <a href="/assets/resume.pdf">PDF</a></p>
-
-<section>
-  <h2>Experience</h2>
-  {% for job in cv.experience %}
-  <div class="job">
-    <h3><span class="title">{{ job.company }}</span><time>{{ job.dates }}</time></h3>
-    {% for role in job.roles %}
-      <p class="role">{{ role.title }}</p>
-      <ul>{% for b in role.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
-    {% endfor %}
-  </div>
-  {% endfor %}
-</section>
-
-<section>
-  <h2>Skills</h2>
-  <dl class="skills">
-    {% for s in cv.skills %}<dt>{{ s.label }}</dt><dd>{{ s.items }}</dd>{% endfor %}
-  </dl>
-</section>
-
-<section>
-  <h2>Education</h2>
-  {% for e in cv.education %}
-  <p>{{ e.school }}, {{ e.detail }}, {{ e.year }}</p>
-  {% endfor %}
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CV · Kenneth Transier</title>
+  <meta http-equiv="refresh" content="0; url=/assets/resume.pdf">
+</head>
+<body><a href="/assets/resume.pdf">CV (PDF)</a></body>
+</html>

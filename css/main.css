@@ -96,8 +96,6 @@ footer { margin-top: 6rem; display: flex; gap: 3rem; }
 footer nav { display: flex; flex-direction: column; gap: 0.2rem; }
 footer a { color: var(--muted); text-decoration: none; }
 footer a:hover { color: var(--text); }
-.credits { margin: 2rem 0 0; font-size: 0.8rem; color: var(--muted); }
-.credits a { color: inherit; }
 
 @media (max-width: 640px) {
   .hero h1 { font-size: 2.2rem; }
