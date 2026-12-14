@@ -2,6 +2,7 @@
 title: Fielded
 link: https://fielded.shop
 order: 3
+tagline: "Product search engine for ethically made goods"
 logo: /images/logos/fielded.svg
 stack: [Rails, PostgreSQL, Heroku]
 ---
