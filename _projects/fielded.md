@@ -1,6 +1,5 @@
 ---
 title: Fielded
-tagline: Product search for well-made things, with no sponsored results
 link: https://fielded.shop
 order: 3
 logo: /images/logos/fielded.svg
