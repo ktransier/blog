@@ -3,12 +3,12 @@
   --text: #21201c;
   --muted: #6f6e69;
   --rule: #cfceca;
-  --hover: #f0efec;
+  --hover: #f4f4f2;
   --font: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #191918; --text: #eeeeec; --muted: #a09f9a; --rule: #3b3a37; --hover: #232321; }
+  :root { --bg: #191918; --text: #eeeeec; --muted: #a09f9a; --rule: #3b3a37; --hover: #1f1f1e; }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -59,9 +59,9 @@ section { margin-bottom: 4rem; }
 .projects .name { font-weight: 600; text-decoration: none; }
 .projects li:hover .name { text-decoration: underline; }
 .projects .sub { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
-.store { white-space: nowrap; margin-left: 0.4rem; color: var(--muted); text-decoration: none; }
+.store { white-space: nowrap; margin-left: 0.5rem; color: var(--muted); text-decoration: none; }
 .store:hover { color: var(--text); }
-.icon { width: 1.15em; height: 1.15em; vertical-align: -0.2em; }
+.icon { width: 0.95em; height: 0.95em; vertical-align: -0.1em; }
 
 .meta { color: var(--muted); margin: -1rem 0 2rem; }
 

@@ -4,8 +4,8 @@
   <li>
     <img class="logo" src="{{ p.logo }}" alt="" width="52" height="52">
     <div>
-      <a class="name" href="{{ p.link }}">{{ p.title }}</a>
-      {% if p.tagline or p.ios or p.android %}<p class="sub">{{ p.tagline }}{% if p.ios %} <a class="store" href="{{ p.ios }}" aria-label="{{ p.title }} for iOS" title="iOS">{% include icon.html name="ios" %}</a>{% endif %}{% if p.android %} <a class="store" href="{{ p.android }}" aria-label="{{ p.title }} for Android" title="Android">{% include icon.html name="android" %}</a>{% endif %}</p>{% endif %}
+      <a class="name" href="{{ p.link }}">{{ p.title }}</a>{% if p.ios %} <a class="store" href="{{ p.ios }}" aria-label="{{ p.title }} for iOS" title="iOS">{% include icon.html name="ios" %}</a>{% endif %}{% if p.android %} <a class="store" href="{{ p.android }}" aria-label="{{ p.title }} for Android" title="Android">{% include icon.html name="android" %}</a>{% endif %}
+      {% if p.tagline %}<p class="sub">{{ p.tagline }}</p>{% endif %}
     </div>
   </li>
   {% endfor %}

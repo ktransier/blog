@@ -2,7 +2,7 @@
 title: Training Plan
 tagline: "Minimalist training log for endurance athletes"
 link: https://trainingplan.app
-order: 7
+order: 3
 ios: https://apps.apple.com/us/app/trainingplan-app/id1493068768
 logo: /images/logos/training-plan.png
 stack: [Swift, SwiftUI, Rails API]
