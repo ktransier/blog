@@ -1,5 +1,5 @@
 ---
-title: Book Recs
+title: BookRecs.club
 tagline: "The best way to recommend a book"
 link: https://bookrecs.club
 order: 2
