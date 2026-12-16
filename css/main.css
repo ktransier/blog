@@ -41,8 +41,8 @@ h3 { font-size: 1.125rem; margin: 0; }
 
 .home header { display: none; }
 .hero { margin: 4.5rem 0 4.5rem; }
-.hero-sub { margin: 1rem 0 0; font-size: 1.25rem; color: var(--muted); }
-.hero-sub a { margin-left: 0.9rem; color: var(--muted); }
+.hero-sub { margin: 1rem 0 0; font-size: min(1.25rem, 3.7vw); color: var(--muted); white-space: nowrap; }
+.hero-sub a { margin-left: 0.75em; color: var(--muted); }
 .hero-sub a:hover { color: var(--text); }
 .hero h1 { font-size: 2.75rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.05; margin: 0; }
 .tagline { font-size: 1.35rem; line-height: 1.45; color: var(--muted); margin: 0; max-width: 32rem; }
